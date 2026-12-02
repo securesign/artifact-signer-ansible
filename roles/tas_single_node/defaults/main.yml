@@ -17,7 +17,7 @@ tas_single_node_trust_root:
 # To avoid breaking our structural tests
 
 tas_single_node_fulcio_server_image:
-  "registry.redhat.io/rhtas/fulcio-rhel9@sha256:94159fb08db95542323200c44783c45923f253deb783551a868d4db38977643b"
+  "registry.redhat.io/rhtas/fulcio-rhel9@sha256:baf638ecd66c839591f47f2a704710e68d12f12bff884f159ee5dbf25cf37427"
 tas_single_node_trillian_log_server_image:
   "registry.redhat.io/rhtas/trillian-logserver-rhel9@sha256:829d57424df1ffa8398c60192480a8869472af2d175e5aa40794abe74936f018"
 tas_single_node_trillian_log_signer_image:
