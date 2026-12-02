@@ -1173,7 +1173,7 @@ argument_specs:
         type: "str"
         required: false
         version_added: "1.1.0"
-        default: "registry.redhat.io/rhtas/rekor-server-rhel9@sha256:241c175d604dc28b818454a69863a3a22693fadbd7d7bc9f2560bee20fdf1d0e"
+        default: "registry.redhat.io/rhtas/rekor-server-rhel9@sha256:2b1232b60502845b4476dc05efa441ae8f02df0f212c55b936c666b49414a0f7"
       tas_single_node_rekor_monitor_image:
         description: "Rekor monitor image"
         type: "str"
