@@ -45,7 +45,7 @@ tas_single_node_trillian_netcat_image:
 tas_single_node_nginx_image:
   "registry.redhat.io/rhel9/nginx-124@sha256:d5cec86a9adf972dbfa0d87b134e7c404706cc1920fc2e6a2b146e290276f219"
 tas_single_node_timestamp_authority_image:
-  "registry.redhat.io/rhtas/timestamp-authority-rhel9@sha256:5f0d113763d29c149afc6f066f0df6aa9471bda89f6e599a470af06611b79003"
+  "registry.redhat.io/rhtas/timestamp-authority-rhel9@sha256:ff554b779ad1e96ef6792064de40f548a70cfc56adf2e019a7d29737a0032de2"
 tas_single_node_rekor_search_ui_image:
   "registry.redhat.io/rhtas/rekor-search-ui-rhel9@sha256:185f14ae66bef9fb9cb2abe4cf2576e289f1757e901c46b3d25e92783b0d762c"
 # Create Tree
