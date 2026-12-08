@@ -1209,7 +1209,7 @@ argument_specs:
         type: "str"
         required: false
         version_added: "1.1.0"
-        default: "registry.redhat.io/rhtas/trillian-database-rhel9@sha256:a1a7d43a20f1776118fb359b1223307356bac543cda4267af33b7175b0699f04"
+        default: "registry.redhat.io/rhtas/trillian-database-rhel9@sha256:b46f2721a0d9f5d98056894f871cf6258ade7ba50235aeb1d4f84bcc87957366"
       tas_single_node_tuf_image:
         description: "TUF server image"
         type: "str"
