@@ -71,11 +71,17 @@
         msg: "Password for registry.redhat.io is not set, please provide it via TAS_SINGLE_NODE_REGISTRY_PASSWORD env variable"
       when: aap_setup_prep_inv_secrets.all.registry_password == ""
 
-    - name: Include and execute AAP utility roles for setup
+    - name: Download the AAP installer
+      ansible.builtin.include_role:
+        name: infra.aap_utilities.aap_setup_download
+      vars:
+        # The role reads one page. Dashboard releases can fill the default 25 entries.
+        aap_setup_down_images_url: "https://api.access.redhat.com/management/v1/images/cset/{{ aap_setup_down_release }}?limit=100"
+
+    - name: Prepare and install AAP
       ansible.builtin.include_role:
         name: "{{ item }}"
       loop:
-        - infra.aap_utilities.aap_setup_download
         - infra.aap_utilities.aap_setup_prepare
         - infra.aap_utilities.aap_setup_install
 
