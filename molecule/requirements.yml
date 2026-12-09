@@ -3,7 +3,8 @@
 ---
 
 collections:
-  - community.general
+  - name: community.general
+    version: "<14.0.0"
   - community.crypto
   - containers.podman
   - amazon.aws
