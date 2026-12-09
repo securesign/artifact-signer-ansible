@@ -53,7 +53,7 @@ tas_single_node_createtree_image:
   "registry.redhat.io/rhtas/createtree-rhel9@sha256:e6dcf0b1c41d1124856581ac239b171b0bdcfae62bde6beae3f52f4f11f81083"
 # CLI Server
 tas_single_node_client_server_image:
-  "registry.redhat.io/rhtas/client-server-rhel9@sha256:e119e102782b9b7eeb95b9ebb5c86feeca307b01d8aee2781cfdd98a5f03caab"
+  "registry.redhat.io/rhtas/client-server-rhel9@sha256:750308ecd1d32ae24e845fcbda44eb46f176dc282d00c8629c08db9cb904bb8a"
 
 tas_single_node_signing_config_url_mode: external
 
