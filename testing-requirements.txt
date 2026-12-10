@@ -8,5 +8,5 @@ botocore==1.43.28
 boto3==1.43.28
 docutils==0.19
 galaxy-importer==0.4.44
-molecule==25.12.0
-sphinx==7.3.7
+molecule==26.12.0
+sphinx==9.2.0
