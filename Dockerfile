@@ -13,7 +13,7 @@ USER root
 
 RUN ansible-galaxy collection build --force
 
-FROM registry.redhat.io/ubi10-minimal:latest@sha256:3c674490453d5fb3d655b15874d33fa5e8ba6b33fad9ea2954b143c896f98516
+FROM registry.redhat.io/ubi10-minimal:latest@sha256:923cf8068c7a8ef9c02e2b8682a04d949473e78d5585884bca4e42ee5b497f5e
 
 LABEL vendor="Red Hat, Inc."
 LABEL url="https://www.redhat.com"
