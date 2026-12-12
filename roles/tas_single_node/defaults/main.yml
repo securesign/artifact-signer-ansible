@@ -39,7 +39,7 @@ tas_single_node_trillian_db_image:
 tas_single_node_tuf_image:
   "registry.redhat.io/rhtas/tuffer-rhel9@sha256:f07c46d559d9c400bfaa52cb705410ed08010be1edd3c6f1cf8b0981931d7d0c"
 tas_single_node_http_server_image:
-  "registry.redhat.io/ubi9/httpd-24@sha256:f101418a8f817df2359b7a63076fb9dadf43f334ec7ffdc838d5e0a440544703"
+  "registry.redhat.io/ubi9/httpd-24@sha256:d2387d465e7444b84af85ed93c3368b13868ab80c081d632d29cd007c8c5930c"
 tas_single_node_trillian_netcat_image:
   "registry.redhat.io/openshift4/ose-tools-rhel9@sha256:c3d68b07786f4216b51421887de1a829aaf2b3d43613e2d53c71f124dd34a8a6"
 tas_single_node_nginx_image:
