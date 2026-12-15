@@ -1185,7 +1185,7 @@ argument_specs:
         type: "str"
         required: false
         version_added: "1.1.0"
-        default: "registry.redhat.io/rhtas/certificate-transparency-rhel9@sha256:48d79f34792d52f4f92f99327c726baf23ffd69a84335680ab44f159960ab764"
+        default: "registry.redhat.io/rhtas/certificate-transparency-rhel9@sha256:58fc0e9da62f7d32378136e7b9829cc051e8b290c3ec03c4995139dc252bfc10"
       tas_single_node_ctlog_monitor_image:
         description: "ctlog monitor image"
         type: "str"
