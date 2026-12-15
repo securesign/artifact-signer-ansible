@@ -1179,7 +1179,7 @@ argument_specs:
         type: "str"
         required: false
         version_added: "1.1.0"
-        default: "registry.redhat.io/rhtas/certificate-transparency-rhel9@sha256:414334f1507b75a4c6e0c4fe4fea17acccab41d3f076163dd65c43c55d60dc7c"
+        default: "registry.redhat.io/rhtas/certificate-transparency-rhel9@sha256:0c43cf865a5410a6143b4ed22af3f0ef60145e4dc74453ac7e44b57b7c982a5b"
       tas_single_node_redis_image:
         description: "Redis image"
         type: "str"
