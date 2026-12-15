@@ -1203,7 +1203,7 @@ argument_specs:
         type: "str"
         required: false
         version_added: "1.1.1"
-        default: "registry.redhat.io/rhtas/rekor-backfill-redis-rhel9@sha256:8be71af65d0ba1b85901e7b8b156f9255e825cd05ea1428439a1f47723f044cd"
+        default: "registry.redhat.io/rhtas/rekor-backfill-redis-rhel9@sha256:fe16bd28b3e317a0fc9648a0012cd864e0aab3675ffb09b3073baf3e346e6a3f"
       tas_single_node_trillian_db_image:
         description: "Trillian database image"
         type: "str"
