@@ -1,4 +1,4 @@
-FROM registry.redhat.io/ansible-automation-platform-26/ansible-dev-tools-rhel9:latest@sha256:e0b4a085de1ad70d627730f471de3f1bf411d34298e4302cf5a7ee3a14c4c4bb AS builder
+FROM registry.redhat.io/ansible-automation-platform-26/ansible-dev-tools-rhel9:latest@sha256:c2d06d386c71e2d1a662f5100d63cd8455d1c619b576f1dcec4c15c4cbc986b2 AS builder
 
 WORKDIR /tmp/source
 
